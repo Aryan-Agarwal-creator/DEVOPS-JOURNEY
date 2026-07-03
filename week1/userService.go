@@ -57,7 +57,6 @@ func getUsers(w http.ResponseWriter, r *http.Request) {
 
 func heathCheck(w http.ResponseWriter, r *http.Request) {
 	fmt.Fprintf(w, `{"status":"ok","service":"user-service"}`)
-	fmt.Fprintf(w, r)
 	
 }
 
